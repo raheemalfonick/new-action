@@ -7,4 +7,4 @@ console.log("Application is running!");
 console.log("Addition:", add(10, 20));
 
 
-console.log("Application is !");
+console.log("Application is end !");
