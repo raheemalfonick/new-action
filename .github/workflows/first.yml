@@ -5,7 +5,7 @@ jobs:
         runs-on: ubuntu-latest
         steps:
             - name: checkout
-              uses: actions/checkout@4
+              uses: actions/checkout@3
               with:
                 node-versions: 24
                 cache: npm
